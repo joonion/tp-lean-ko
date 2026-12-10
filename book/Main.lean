@@ -25,7 +25,10 @@ def config : RenderConfig where
   emitHtmlMulti := .immediately
   htmlDepth := 1
   extraFiles := [("static", "static")]
-  extraFilesHtml := [("../LICENSE", "LICENSE.txt")]
+  extraFilesHtml := [
+    ("../LICENSE", "LICENSE.txt"),
+    ("naver0864f9f2fc3aa7784c7a09f1d048eedb.html", "naver0864f9f2fc3aa7784c7a09f1d048eedb.html")
+  ]
   extraCss := Std.HashSet.ofList [
     r#"main .titlepage .authors > .author { display: block; }
        main .titlepage .authors > .author::after { content: none; }"#
